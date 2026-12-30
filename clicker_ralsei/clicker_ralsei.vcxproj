@@ -138,7 +138,7 @@
   <ItemGroup>
     <ClCompile Include="Animation+.cpp" />
     <ClCompile Include="Animation.cpp" />
-    <ClCompile Include="AssetManeger.cpp" />
+    <ClCompile Include="AssetManager.cpp" />
     <ClCompile Include="Backup.cpp" />
     <ClCompile Include="Button.cpp" />
     <ClCompile Include="Heart.cpp" />

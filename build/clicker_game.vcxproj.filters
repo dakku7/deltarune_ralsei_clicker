@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\AssetManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Animation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Animation+.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Button.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\LevelSys.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Options.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Text.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Tree.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Player.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Backup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Menu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\mini_game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Scene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Heart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\deltarune_ralsei_clicker-test\clicker_ralsei\Ralsei.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\deltarune_ralsei_clicker-test\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{1A335402-634E-3AAF-A412-119290B1C63E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
