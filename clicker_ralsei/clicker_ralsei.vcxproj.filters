@@ -45,7 +45,7 @@
     <ClCompile Include="mini_game.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="AssetManeger.cpp">
+    <ClCompile Include="AssetManager.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
     <ClCompile Include="Button.cpp">
